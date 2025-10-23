@@ -1,0 +1,9 @@
+@import "../_globalColor";
+
+.dark-mode {
+  background-color: $darkBackground;
+  color:  #007bff;
+  transition: "0.1s";
+}
+
+
